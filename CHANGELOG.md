@@ -1,5 +1,13 @@
 # Changelog
 
+## [8.1.2](https://github.com/pragmaticivan/nestjs-otel/compare/v8.1.1...v8.1.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* **wide-events:** use named wildcard for WideEventMiddleware route ([c8378e7](https://github.com/pragmaticivan/nestjs-otel/commit/c8378e75b0033611fa4636f47a78a4bd79dee4e3))
+* **wide-events:** use named wildcard for WideEventMiddleware route ([38ad97f](https://github.com/pragmaticivan/nestjs-otel/commit/38ad97fa7c091f8f51f15ca77fc2a9785e671d69))
+
 ## [8.1.1](https://github.com/pragmaticivan/nestjs-otel/compare/v8.1.0...v8.1.1) (2026-09-03)
 
 
